@@ -18,13 +18,13 @@ install:
 	$(PYTHON) -m pip install "PyYAML>=6.0"
 
 v2:
-	$(PYTHON) build_v2.py
-	$(PYTHON) export_bundle.py
-	$(PYTHON) export_csv.py
+	$(PYTHON) scripts/build_v2.py
+	$(PYTHON) scripts/export_bundle.py
+	$(PYTHON) scripts/export_csv.py
 
 nool:
-	$(PYTHON) build_nool.py
-	$(PYTHON) check_nool.py
+	$(PYTHON) scripts/build_nool.py
+	$(PYTHON) scripts/check_nool.py
 
 check: v2 nool
 
